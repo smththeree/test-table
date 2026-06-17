@@ -7,7 +7,6 @@
 ## 🚀 Демо
 
 🔗 Live: https://smththeree.github.io/test-table/
-🔗 Repository:
 
 ---
 
