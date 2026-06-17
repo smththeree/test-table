@@ -73,17 +73,6 @@
 
 ---
 
-## 🗂 Структура проекта
-
-```txt
-src/
-├── features/
-│   ├── DataGrid/
-│   ├── Modal/
-│   ├── ThemeSwitcher/
-├── shared/
-│   ├── api/
-│   ├── hooks/
-│   ├── types/
-├── App.tsx
-```
+## Запуск 
+npm install
+npm run dev
