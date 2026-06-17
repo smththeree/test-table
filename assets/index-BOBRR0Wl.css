@@ -1,0 +1,1 @@
+*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;font-family:Inter,sans-serif}#root{min-height:100vh}.app{justify-content:center;align-items:center;min-height:100vh;padding:24px;display:flex}.theme-switcher{top:10px;right:10px;position:absolute!important}
